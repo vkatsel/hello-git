@@ -1,0 +1,1 @@
+print("pryvit, ya Nikitos")
